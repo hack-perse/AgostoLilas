@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Outubro Lilás — Conscientização e Ação</title>
+  <meta name="description" content="Campanha Outubro Lilás: mobilização comunitária, saúde e respeito. Materiais, programação e como participar." />
+  <meta property="og:title" content="Outubro Lilás — Conscientização e Ação" />
+  <meta property="og:description" content="Uma página simples e elegante para divulgar sua campanha Outubro Lilás." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --lilas:#8e77f5; /* lilás base */
+      --lilas-escuro:#6d5ad9;
+      --lilas-claro:#eee9ff;
+      --grafite:#cf94ca;
+    }
+    html, body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    .bg-grid {
+      background-image: radial-gradient(rgba(142,119,245,.25) 1px, transparent 1px);
+      background-size: 14px 14px;
+      background-position: -10px -10px;
+    }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,.6); }
+
+    .ciee{
+      border: 1px solid black;
+      border-radius: 7px;
+      width: 200px;
+      font-size: large;
+      text-align: center;
+      padding: 5px;
+      color: #8e77f5;
+      font-weight: bold;
+    }
+
+    .ciee:root{
+      background-color: #6d5ad9;
+      color: white;
+    }
+
+    .final{
+      font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      font-weight: bold;
+      font-size: 30px;
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Header -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-[var(--lilas-claro)] via-white to-white bg-grid"></div>
+    <nav class="relative z-10 max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-[var(--lilas)] text-white font-black">OL</span>
+        <span class="font-semibold tracking-tight group-hover:text-[var(--lilas-escuro)] transition">Outubro Lilás</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a class="hover:text-[var(--lilas-escuro)]" href="#sobre">Sobre</a>
+        <a class="hover:text-[var(--lilas-escuro)]" href="#acoes">Ações</a>
+        <a class="hover:text-[var(--lilas-escuro)]" href="#programacao">Programação</a>
+        <a class="hover:text-[var(--lilas-escuro)]" href="#materiais">Origem</a>
+        <a class="ciee">CIEE</a>
+      </div>
+    </nav>
+
+    <section id="inicio" class="relative z-10 max-w-7xl mx-auto px-6 pt-6 pb-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--lilas-escuro)] bg-[var(--lilas-claro)] px-3 py-1 rounded-full">Campanha comunitária</span>
+        <h1 class="mt-4 text-4xl md:text-5xl font-extrabold leading-tight text-[var(--grafite)]">Outubro Lilás
+          <span class="block text-[var(--lilas-escuro)]">conscientizar, acolher e agir</span>
+        </h1>
+        <p class="mt-4 text-lg text-slate-600 max-w-prose">Esta página foi criada para ajudar sua organização, escola ou comunidade a promover o <strong>Outubro Lilás</strong> — um mês de mobilização que usa a cor lilás para inspirar respeito, informação de qualidade e redes de apoio. Adapte os textos, inclua sua identidade visual e leve a campanha para onde você está.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-6 rounded-3xl bg-gradient-to-tr from-[var(--lilas)]/20 via-transparent to-[var(--lilas-escuro)]/20"></div>
+        <div class="relative glass rounded-3xl p-6 shadow-xl">
+          <h3 class="text-xl font-bold text-[var(--grafite)]">Mensagem central</h3>
+          <p class="mt-2 text-slate-700">Use o Outubro Lilás para promover <strong>informação responsável</strong>, fortalecer serviços locais e incentivar atitudes de <strong>cuidado e respeito</strong>. Cada cidade pode adaptar o foco conforme suas necessidades (saúde, direitos, acolhimento, educação, etc.).</p>
+          <ul class="mt-4 grid sm:grid-cols-2 gap-3 text-sm">
+            <li class="p-3 rounded-xl bg-white border">Guias e rodas de conversa</li>
+            <li class="p-3 rounded-xl bg-white border">Iluminação e laços lilás</li>
+            <li class="p-3 rounded-xl bg-white border">Capacitação de equipes</li>
+            <li class="p-3 rounded-xl bg-white border">Campanhas nas redes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid lg:grid-cols-3 gap-10 items-start">
+      <div class="lg:col-span-2">
+        <h2 class="text-3xl font-bold text-[var(--grafite)]">O que é o Outubro Lilás?</h2>
+        <p class="mt-4 text-slate-700 leading-relaxed">É uma iniciativa de conscientização que utiliza a cor lilás como símbolo de <strong>solidariedade, empatia e informação</strong>. A proposta desta página é oferecer um <em>modelo flexível</em> para que sua instituição destaque temas prioritários ao longo de outubro — como saúde, bem‑estar, direitos, prevenção de violências, equidade de gênero e inclusão— alinhando-se às demandas locais.</p>
+        <div class="mt-6 grid md:grid-cols-3 gap-4">
+          <div class="p-5 rounded-2xl border bg-white">
+            <p class="text-sm text-slate-500">Objetivo</p>
+            <p class="font-semibold">Informar e mobilizar a comunidade</p>
+          </div>
+          <div class="p-5 rounded-2xl border bg-white">
+            <p class="text-sm text-slate-500">Público</p>
+            <p class="font-semibold">Escolas, serviços, empresas e cidadãos</p>
+          </div>
+          <div class="p-5 rounded-2xl border bg-white">
+            <p class="text-sm text-slate-500">Abordagem</p>
+            <p class="font-semibold">Ações educativas + redes de apoio</p>
+          </div>
+        </div>
+      </div>
+      <aside class="p-6 rounded-2xl bg-[var(--lilas-claro)] border">
+        <h3 class="font-bold text-[var(--lilas-escuro)]">Quem se enquadra nessa <strong>Campanha:</strong></h3>
+        <ul class="mt-3 space-y-2 text-sm text-slate-700 list-disc pl-5">
+          <li>Mulheres que sofrem <strong>pressão do marido ou agressão.</strong></li>
+          <li>Pessoas que sofre <strong>agressões verbais, psicológicas e físicas.</strong></li>
+          <li>Pessoas que sofrem <strong>abuso de autoridade ou poder</strong> exercido por uma pessoa ou grupo para controlar, oprimir, humilhar ou causar dano a outra pessoa ou grupo</strong>.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Ações sugeridas -->
+  <section id="acoes" class="bg-gradient-to-b from-white to-[var(--lilas-claro)]/70">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold text-[var(--grafite)]">Ações que funcionam</h2>
+      <p class="mt-3 text-slate-700">Use estas ideias como ponto de partida e adapte à sua realidade.</p>
+      <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border bg-white shadow-sm">
+          <h3 class="font-semibold">Rodas de conversa</h3>
+          <p class="mt-2 text-sm text-slate-600">Encontros presenciais ou online com profissionais convidados e espaço para dúvidas.</p>
+        </div>
+        <div class="p-6 rounded-2xl border bg-white shadow-sm">
+          <h3 class="font-semibold">Formação de multiplicadores</h3>
+          <p class="mt-2 text-sm text-slate-600">Capacite educadores, líderes comunitários e equipes de atendimento.</p>
+        </div>
+        <div class="p-6 rounded-2xl border bg-white shadow-sm">
+          <h3 class="font-semibold">Campanha visual</h3>
+          <p class="mt-2 text-sm text-slate-600">Laços, iluminação de prédios e materiais digitais com o lilás como destaque.</p>
+        </div>
+        <div class="p-6 rounded-2xl border bg-white shadow-sm">
+          <h3 class="font-semibold">Mutirões de orientação</h3>
+          <p class="mt-2 text-sm text-slate-600">Pontos de informação e encaminhamento para serviços da rede.</p>
+        </div>
+        <div class="p-6 rounded-2xl border bg-white shadow-sm">
+          <h3 class="font-semibold">Escuta e acolhimento</h3>
+          <p class="mt-2 text-sm text-slate-600">Divulgue canais de apoio e protocolos de atendimento.</p>
+        </div>
+        <div class="p-6 rounded-2xl border bg-white shadow-sm">
+          <h3 class="font-semibold">Desafios nas redes</h3>
+          <p class="mt-2 text-sm text-slate-600">Filtros, molduras e hashtags para engajar a comunidade.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programação -->
+  <section id="programacao" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="flex items-center justify-between gap-4">
+      <h2 class="text-3xl font-bold text-[var(--grafite)]">Programação do mês</h2>
+    </div>
+    <p class="mt-2 text-slate-600">Exemplo de agenda. Edite os itens conforme sua realidade.</p>
+    <ul id="agenda" class="mt-6 space-y-3">
+      <li class="p-5 border rounded-2xl bg-white">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-sm text-slate-500">01 de outubro</p>
+            <p class="font-semibold">Abertura oficial da campanha</p>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-[var(--lilas-claro)] text-[var(--lilas-escuro)]">Solene</span>
+        </div>
+      </li>
+      <li class="p-5 border rounded-2xl bg-white">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-sm text-slate-500">08 de outubro</p>
+            <p class="font-semibold">Roda de conversa: informação que acolhe</p>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-[var(--lilas-claro)] text-[var(--lilas-escuro)]">Roda</span>
+        </div>
+      </li>
+      <li class="p-5 border rounded-2xl bg-white">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-sm text-slate-500">22 de outubro</p>
+            <p class="font-semibold">Ação comunitária: orientação e encaminhamentos</p>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-[var(--lilas-claro)] text-[var(--lilas-escuro)]">Mutirão</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Materiais -->
+<section id="materiais" class="bg-gradient-to-t from-white to-[var(--lilas-claro)]/70">
+  <div class="max-w-4xl mx-auto px-6 py-16">
+    <div class="p-8 border rounded-3xl bg-white shadow-lg text-center">
+      <!-- Imagem ilustrativa grande -->
+      <img src="https://portalc3.net/wp-content/uploads/2024/08/Agosto-Lilas.jpg" 
+           alt="Laço lilás" class="mx-auto mb-6 w-40 h-40 object-contain">
+
+      <h2 class="text-3xl font-bold text-[var(--grafite)] mb-2">Origem do Agosto lilas</h2>
+      <p class="text-slate-700 mb-4">Baseado em uma lei púbicla <strong>A Lei Maria da Penha</strong></p>
+      
+      <p class="text-slate-600">Uma mulher chamada Maria da Penha era agredida pelo seu marido, e ela foi a primeira mulher a denúnciar essa atitude, já que em 2006 esse ato não era comum pela falta de lei de proteção a mulher que na época não tinha apoio de leis contra agressão.</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- FAQ -->
+  <section id="faq" class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-[var(--grafite)]">Perguntas frequentes</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-6">
+      <details class="p-5 border rounded-2xl bg-white">
+        <summary class="font-semibold cursor-pointer">Qual é o foco do Outubro Lilás?</summary>
+        <p class="mt-2 text-slate-700">Esta página traz um <strong>modelo neutro</strong> para que cada equipe defina o foco conforme a realidade local (saúde, bem‑estar, direitos, equidade, prevenção, etc.).</p>
+      </details>
+      <details class="p-5 border rounded-2xl bg-white">
+        <summary class="font-semibold cursor-pointer">Como começar a campanha?</summary>
+        <p class="mt-2 text-slate-700">Escolha um tema anual, crie uma identidade visual, monte um calendário e envolva parceiros da rede local (serviços públicos, escolas, empresas e ONGs).</p>
+      </details>
+      <details class="p-5 border rounded-2xl bg-white">
+        <summary class="font-semibold cursor-pointer">Podemos adaptar o conteúdo?</summary>
+        <p class="mt-2 text-slate-700">Sim! Troque textos, adicione logos e links de referência da sua região. Esta página foi pensada para ser personalizada.</p>
+      </details>
+      <details class="p-5 border rounded-2xl bg-white">
+        <summary class="font-semibold cursor-pointer">Há boas práticas de linguagem?</summary>
+        <p class="mt-2 text-slate-700">Prefira uma linguagem acessível, inclusiva, acolhedora e com fontes verificáveis. Divulgue canais de apoio e evite sensacionalismo.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Rodapé / CTA -->
+  <section id="participar" class="bg-[var(--grafite)] text-white">
+    <div class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="final">Agressão não é brincadeira?</h2>
+      </div>
+      <form class="space-y-3" onsubmit="event.preventDefault();alert('Recebemos seu interesse! Substitua por sua integração de formulário.');">
+      </form>
+    </div>
+    <footer class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-3">
+        <h1 class="campanha">©Campanha Outubro Lilás </h1>
+        <div class="flex items-center gap-4 text-sm">
+          <a class="hover:underline" href="https://pt.wikipedia.org/wiki/Agosto_Lil%C3%A1s">Conheça melhor sobre o a <strong>CAMPANHA</strong></a>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <script>
+    // Atualiza o ano automaticamente
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    // Adicionar itens à programação (exemplo simples)
+    document.getElementById('addAtividade').addEventListener('click', () => {
+      const data = prompt('Data do evento (ex: 15 de outubro)');
+      const titulo = prompt('Título da atividade');
+      const tag = prompt('Etiqueta (ex: Oficina, Palestra)');
+      if (!data || !titulo) return;
+      const li = document.createElement('li');
+      li.className = 'p-5 border rounded-2xl bg-white';
+      li.innerHTML = `
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-sm text-slate-500">${data}</p>
+            <p class="font-semibold">${titulo}</p>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-[var(--lilas-claro)] text-[var(--lilas-escuro)]">${tag || 'Atividade'}</span>
+        </div>`;
+      document.getElementById('agenda').appendChild(li);
+    });
+  </script>
+</body>
+</html>
